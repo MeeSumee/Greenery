@@ -7,7 +7,6 @@ on:
   workflow_dispatch:
 jobs:
   backport:
-    needs: check
     name: Backport
     runs-on: ubuntu-slim
     steps:
