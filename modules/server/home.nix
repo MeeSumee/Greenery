@@ -28,6 +28,9 @@
           "/var/lib/hass:/config:rw"
           "/run/dbus:/run/dbus:ro"
         ];
+        devices = [
+          "/dev/ttyUSB0:/dev/ttyUSB0"
+        ];
         log-driver = "journald";
         extraOptions = [
           # Restrict permissions & only have what is defined
