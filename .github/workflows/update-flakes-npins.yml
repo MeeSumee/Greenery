@@ -41,7 +41,7 @@ jobs:
         token: ${{ steps.generate-token.outputs.token }}
 
     - name: Install Nix
-      uses: nixbuild/nix-quick-install-action@v35
+      uses: nixbuild/nix-quick-install-action@v36
       with:
         nix_version: 2.34.7
         nix_conf: |
