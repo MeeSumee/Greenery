@@ -43,7 +43,7 @@ jobs:
     - name: Install Nix
       uses: nixbuild/nix-quick-install-action@v36
       with:
-        nix_version: 2.34.7
+        nix_version: 2.36.0
         nix_conf: |
           keep-env-derivations = true
           keep-outputs = true
