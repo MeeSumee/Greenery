@@ -38,7 +38,7 @@ jobs:
           nix_version: 2.34.7
 
       - name: Cachix
-        uses: cachix/cachix-action@v17
+        uses: cachix/cachix-action@v18
         with:
           name: sumee
           authToken: "${{ secrets.CACHIX_AUTH }}"
@@ -88,7 +88,7 @@ jobs:
             build-dir = /nix/build
 
       - name: Cachix
-        uses: cachix/cachix-action@v17
+        uses: cachix/cachix-action@v18
         with:
           name: sumee
           authToken: "${{ secrets.CACHIX_AUTH }}"
