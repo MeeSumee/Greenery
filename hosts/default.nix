@@ -28,6 +28,6 @@
       ];
     };
 
-  hosts = ["greenery" "kaolin" "verdure"];
+  hosts = ["greenery" "kaolin"];
 in
   genAttrs hosts mkHost

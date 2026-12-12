@@ -31,7 +31,7 @@ jobs:
       actions: write
     strategy:
       matrix:
-        hosts: [greenery, kaolin, verdure]
+        hosts: [greenery, kaolin]
 
     steps:
       - uses: actions/checkout@v7
