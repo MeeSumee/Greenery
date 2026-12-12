@@ -50,9 +50,6 @@
             verdure fd7a:115c:a1e0::c737:c515
             kaolin fd7a:115c:a1e0::b637:7f6f
             seed fd7a:115c:a1e0::222b:883a
-
-            quartz fd7a:115c:a1e0::c2b:1b5a
-            obsidian fd7a:115c:a1e0::c634:f339
           '';
 
           blocked_names.blocked_names_file = let
