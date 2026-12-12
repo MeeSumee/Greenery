@@ -59,7 +59,7 @@ jobs:
       # Build packages if changed
       - name: Build package derivations
         if: steps.filter.outputs.packages == 'true'
-        run: nix build .#stmc-cursor .#dickord .#caddyscale .#frigate-yolo-model
+        run: nix build .#caddyscale
 
   derivations:
     needs: archives
