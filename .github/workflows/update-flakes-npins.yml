@@ -1,29 +1,11 @@
 name: "Update flakes & npins"
 on:
   schedule:
-    - cron: "0 8 * * 6" # 8 am UTC on Saturday
+    - cron: "0 8 4 * *" # 8 am UTC on the 4th of every month
   workflow_dispatch:
 jobs:
-  check:
-    name: Check if its an alternating weekend
-    runs-on: ubuntu-slim
-    outputs:
-      run: ${{ steps.saturday.outputs.run }}
-    steps:
-      # Uses week number to determine whether to run workflow
-      - name: Check if the Saturday is an even number
-        id: saturday
-        run: |
-          WEEK=$(date -u +%V)
-          if [ $((WEEK % 2)) -ne 0 ]; then 
-            echo "run=false" >> $GITHUB_OUTPUT
-          else
-            echo "run=true" >> $GITHUB_OUTPUT
-          fi
   update:
-    needs: check
     name: Update script
-    if: ${{ needs.check.outputs.run == 'true' || github.event_name == 'workflow_dispatch' }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
