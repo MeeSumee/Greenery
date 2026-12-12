@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     # Don't run on draft PRs
     if: "!github.event.pull_request.draft"
-    # Pipe outputs for the next job incase there are more actions to do
+    # Store flake lockfile condition to run additional tasks for other jobs
     outputs:
       lockfile: ${{ steps.filter.outputs.lockfile }}
     steps:
@@ -27,6 +27,7 @@ jobs:
       - uses: dorny/paths-filter@v4
         id: filter
         with:
+          # These filters are for the current job
           filters: |
             lockfile: 'flake.lock'
             npins: 'npins/sources.json'
@@ -82,10 +83,15 @@ jobs:
           nix-permission-edict: true # Ensure install nix action has the right permissions
 
       - name: Install Nix
-        uses: DeterminateSystems/nix-installer-action@v23
+        uses: nixbuild/nix-quick-install-action@v36
         with:
-          extra-conf: |
-            build-dir = /nix/build
+          nix_version: 2.36.0
+
+      #- name: Install Nix
+      #  uses: DeterminateSystems/nix-installer-action@v23
+      #  with:
+      #    extra-conf: |
+      #      build-dir = /nix/build
 
       - name: Cachix
         uses: cachix/cachix-action@v18
