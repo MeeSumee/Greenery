@@ -9,9 +9,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "5a2103f535b5f9661fbdb80e4f1b45c0f0f5fc85",
-      "url": "https://github.com/StevenBlack/hosts/archive/5a2103f535b5f9661fbdb80e4f1b45c0f0f5fc85.tar.gz",
-      "hash": "sha256-RmSeKRknZbAJ5LGkABir5tK+YrVe/KUFny19Y5VTbxk="
+      "revision": "eb148e08206b672f572f5c3f5c1ea014e2987707",
+      "url": "https://github.com/StevenBlack/hosts/archive/eb148e08206b672f572f5c3f5c1ea014e2987707.tar.gz",
+      "hash": "sha256-jorlqhDM6vBkBDLGaair2PhvgRAJVUQz0ob1UsMS64Y="
     },
     "catfuzzel": {
       "type": "Git",

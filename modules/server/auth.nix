@@ -37,7 +37,7 @@ in {
           "DB_DATABASE" = "/srv/database/database.sqlite";
         };
         volumes = [
-          "/var/lib/2fauth:/2fauth:rw"
+          "/run/media/sumee/emerald/services/2fauth:/2fauth:rw"
         ];
         ports = [
           "${port}:${port}/tcp"

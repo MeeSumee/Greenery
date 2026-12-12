@@ -111,10 +111,12 @@
 
     server = {
       enable = true;
+      auth.enable = true;
       davis.enable = true;
       immich.enable = true;
       jellyfin.enable = true;
       memos.enable = true;
+      vaultwarden.enable = true;
     };
 
     system = {

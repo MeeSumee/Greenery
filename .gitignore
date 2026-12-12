@@ -1,2 +1,7 @@
 *.qcow2
 result/
+dots/fish/fish_variables
+dots/equibop/
+!dots/equibop/settings
+!dots/equibop/settings.json
+!dots/equibop/themes

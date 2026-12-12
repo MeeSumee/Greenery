@@ -14,6 +14,7 @@
       vaultwarden = {
         enable = true;
         environmentFile = config.age.secrets.secret8.path;
+        backupDir = "/run/media/sumee/emerald/services/vaultwarden";
         config = {
           DOMAIN = "https://vault.onca-ph.ts.net";
           SIGNUPS_ALLOWED = false;

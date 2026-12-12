@@ -169,9 +169,6 @@
         "Experiments": {
             "enabled": false
         },
-        "ExpressionCloner": {
-            "enabled": false
-        },
         "F8Break": {
             "enabled": false
         },
@@ -258,9 +255,6 @@
             "enabled": false
         },
         "KeepCurrentChannel": {
-            "enabled": false
-        },
-        "LastFMRichPresence": {
             "enabled": false
         },
         "LoadingQuotes": {
@@ -529,7 +523,9 @@
             "enabled": false
         },
         "WebKeybinds": {
-            "enabled": true
+            "enabled": true,
+            "showNavigationButtons": true,
+            "overrideCommonKeybinds": true
         },
         "WebScreenShareFixes": {
             "enabled": true
@@ -678,9 +674,6 @@
         "FastDeleteChannels": {
             "enabled": false
         },
-        "FavouriteAnything": {
-            "enabled": false
-        },
         "FileUpload": {
             "enabled": false
         },
@@ -694,9 +687,6 @@
             "enabled": false
         },
         "FontLoader": {
-            "enabled": false
-        },
-        "ForwardAnywhere": {
             "enabled": false
         },
         "FrequentQuickSwitcher": {
@@ -892,7 +882,8 @@
             "enabled": false
         },
         "Questify": {
-            "enabled": false
+            "enabled": false,
+            "migrationVersion": 2
         },
         "QuestionMarkReplacement": {
             "enabled": false
@@ -1111,22 +1102,10 @@
             "enabled": true,
             "disableAnalytics": true
         },
-        "EquicordHelper": {
-            "enabled": true,
-            "noMirroredCamera": false,
-            "removeActivitySection": false,
-            "showYourOwnActivityButtons": false,
-            "forceRoleIcon": false,
-            "restoreFileDownloadButton": false,
-            "noModalAnimation": false,
-            "noBulletPoints": false,
-            "accountStandingButton": false,
-            "disableAdoptTagPrompt": true,
-            "jsonGateway": false
-        },
         "Settings": {
             "enabled": true,
-            "settingsLocation": "aboveNitro"
+            "settingsLocation": "aboveNitro",
+            "includeVencordInfoWhenCopying": true
         },
         "DisableDeepLinks": {
             "enabled": true
@@ -1166,6 +1145,112 @@
         },
         "ConcatenatedModules": {
             "enabled": true
+        },
+        "MusicRichPresence": {
+            "enabled": false
+        },
+        "BetterForwards": {
+            "enabled": false
+        },
+        "EquiTweaks": {
+            "enabled": true,
+            "noMirroredCamera": false,
+            "removeActivitySection": false,
+            "showYourOwnActivityButtons": false,
+            "forceRoleIcon": false,
+            "restoreFileDownloadButton": false,
+            "noModalAnimation": false,
+            "noBulletPoints": false,
+            "accountStandingButton": false,
+            "disableAdoptTagPrompt": true,
+            "jsonGateway": false,
+            "disableHolidayNotifications": false,
+            "hideVoiceIndicatorForMutedChannels": false,
+            "noOnboarding": false,
+            "showAllBadges": false,
+            "enableAutoCorrect": false
+        },
+        "FavoriteAnything": {
+            "enabled": false
+        },
+        "AddAttachments": {
+            "enabled": false
+        },
+        "DirectFileDownload": {
+            "enabled": false
+        },
+        "GifProviderSwitcher": {
+            "enabled": false
+        },
+        "JumpToTop": {
+            "enabled": false
+        },
+        "NoMiddleClickPaste": {
+            "enabled": false
+        },
+        "ProfileSectionsAPI": {
+            "enabled": false
+        },
+        "SurfaceClassesAPI": {
+            "enabled": false
+        },
+        "AdvancedPermissions": {
+            "enabled": false
+        },
+        "AutoJumpToMessage": {
+            "enabled": false
+        },
+        "BetterBackreading": {
+            "enabled": false
+        },
+        "BetterImageEditor": {
+            "enabled": false
+        },
+        "ClipUpload": {
+            "enabled": false
+        },
+        "DownloadAllAttachments": {
+            "enabled": false
+        },
+        "DraftNavigator": {
+            "enabled": false
+        },
+        "GifMaker": {
+            "enabled": false
+        },
+        "LimitlessScreenshare": {
+            "enabled": false
+        },
+        "MarkdownTables": {
+            "enabled": false
+        },
+        "ReactionTimestamps": {
+            "enabled": false
+        },
+        "SedEnhanced": {
+            "enabled": false
+        },
+        "ShowRolesInChat": {
+            "enabled": false
+        },
+        "StopAutoUnread": {
+            "enabled": false
+        },
+        "Streaks": {
+            "enabled": false
+        },
+        "VoiceMessagesInBackground": {
+            "enabled": false
+        },
+        "VoiceStats": {
+            "enabled": false
+        },
+        "ExpressionManager": {
+            "enabled": false
+        },
+        "BetterYouTubeEmbeds": {
+            "enabled": true,
+            "youtubeDescription": false
         }
     },
     "uiElements": {
@@ -1183,9 +1268,13 @@
         "authenticated": false,
         "url": "https://cloud.equicord.org/",
         "settingsSync": false,
-        "settingsSyncVersion": 1777771635126
+        "settingsSyncVersion": 1797035707955
     },
     "ignoreResetWarning": false,
     "userCssVars": {},
-    "themeActivationModes": {}
+    "themeActivationModes": {},
+    "windowsMaterial": "none",
+    "nativeTitleBar": false,
+    "noRoundCorners": false,
+    "disableBackgroundOptimization": true
 }

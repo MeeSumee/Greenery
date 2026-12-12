@@ -37,9 +37,7 @@
 
     server = {
       enable = true;
-      auth.enable = true;
       home.enable = true;
-      vaultwarden.enable = true;
     };
 
     system = {

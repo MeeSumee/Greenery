@@ -31,14 +31,14 @@ jobs:
       actions: write
     strategy:
       matrix:
-        hosts: [greenery, kaolin, verdure]
+        hosts: [greenery, kaolin]
 
     steps:
       - uses: actions/checkout@v7
       - name: Install Nix
-        uses: nixbuild/nix-quick-install-action@v35
+        uses: nixbuild/nix-quick-install-action@v36
         with:
-          nix_version: 2.34.7
+          nix_version: 2.36.0
           nix_conf: |
             keep-env-derivations = true
             keep-outputs = true
@@ -56,7 +56,7 @@ jobs:
           purge-primary-key: never
 
       - name: Cachix readonly
-        uses: cachix/cachix-action@v17
+        uses: cachix/cachix-action@v18
         with:
           name: sumee
 

@@ -1,13 +1,16 @@
 name: "Backport to Stable"
 on:
+  # Runs only after Update flakes & npins
   workflow_run:
     workflows: [Update flakes & npins]
     types:
-      - requested
+      - completed
   workflow_dispatch:
 jobs:
   backport:
     name: Backport
+    # Cancel if it doesn't succeed
+    if: github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-slim
     steps:
       # Creates token to allow for workflow event calls
