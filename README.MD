@@ -2,7 +2,6 @@
 Consists of multiple devices:
 
 - [Greenery](https://github.com/MeeSumee/Greenery?tab=readme-ov-file#greenery): x86-based server with multiple services.
-- [Verdure](https://github.com/MeeSumee/Greenery?tab=readme-ov-file#verdure): Arm-based server with multiple services.
 - [Kaolin](https://github.com/MeeSumee/Greenery?tab=readme-ov-file#kaolin): Swiss VPS acting as both an exit-node and a DNS Server.
 - [Quartz](https://github.com/MeeSumee/Greenery?tab=readme-ov-file#quartz): Gaming and Workstation PC running CachyOS.
 
@@ -34,25 +33,18 @@ nix run .#nixosConfigurations.$HOSTNAME.config.system.build.vm
 I also documented how to install from scratch on my [wiki](https://github.com/MeeSumee/Greenery/wiki/Installation)
 
 ## Updates
-RPi running CoreOS is a disaster and I had absolutely no reason to swap, at least I kept the 
-original so rollover was easy.
+Verdure is now on Home Assistant OS and I get to fully utilize home assistant's featureset.
 
-Meanwhile quartz is now on CachyOS, slowly will build dotfiles.
+I might split into multiple repositories to keep things separated (NixOS, Arch-distros, HAOS)
 
 ## Greenery
 Dell XPS 8940 with i7-11700.
 
 Acts as a home exit-node.
 
-Hosts Jellyfin, Immich, Davis, & Memos.
+Hosts multiple services such as Jellyfin, Immich, Vaultwarden, etc.
 
 Reverse proxied using caddy-tailscale plugin.
-
-## Verdure
-
-Raspberry Pi 4 Model B with 8GB of RAM.
-
-Hosts 2fauth, VaultWarden, & Home Assistant.
 
 ## Kaolin
 
