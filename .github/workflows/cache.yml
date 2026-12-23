@@ -1,13 +1,6 @@
 name: "Push derivations to cachix"
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - master
-    paths:
-      - "flake.lock"
-      - "npins/sources.json"
-      - "pkgs/**"
 
   # Run when pull request is issued
   pull_request:
@@ -68,11 +61,7 @@ jobs:
     # Nahida takes priority even if lockfile hasn't been updated, OR if the workflow is run manually
     if: ${{ needs.archives.outputs.lockfile == 'true' || github.event.pull_request.user.login == 'nahida-greenery[bot]' || github.event_name == 'workflow_dispatch' }}
     timeout-minutes: 60 # So I don't run out of the free 2000 minute limit
-    strategy:
-      matrix:
-        # Build on x86 & arm for my devices
-        os: [ubuntu-latest, ubuntu-24.04-arm]
-    runs-on: ${{ matrix.os }}
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
 
@@ -87,19 +76,13 @@ jobs:
         with:
           nix_version: 2.36.0
 
-      #- name: Install Nix
-      #  uses: DeterminateSystems/nix-installer-action@v23
-      #  with:
-      #    extra-conf: |
-      #      build-dir = /nix/build
-
       - name: Cachix
         uses: cachix/cachix-action@v18
         with:
           name: sumee
           authToken: "${{ secrets.CACHIX_AUTH }}"
 
-      # Evaluates & Builds only for the system based on the matrix (x64 for ubuntu-latest, arm64 for ubuntu-arm)
+      # Evaluates & Builds Nix Derivations
       - name: Build system derivations
         # nix eval expression ensures arm platforms don't get evaluated on x86 platforms & vice-versa
         run: nix run --quiet github:Mic92/nix-fast-build -- --no-nom --skip-cached  --flake ".#checks.$(nix eval --raw --impure --expr builtins.currentSystem)"
