@@ -15,20 +15,8 @@
       };
     };
 
-    # Asusu numberpad driver
-    asusnumpad = {
-      url = "github:asus-linux-drivers/asus-numberpad-driver";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     # Nix-Systems
     systems.url = "github:nix-systems/default";
-
-    # Rust-overlay dependency matching for lanzaboote and aagl
-    rust-overlay = {
-      url = "github:oxalica/rust-overlay/stable";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
 
     # Lanzaboote
     lanzaboote = {
@@ -36,17 +24,6 @@
       inputs = {
         nixpkgs.follows = "nixpkgs";
         pre-commit.follows = "";
-        rust-overlay.follows = "rust-overlay";
-      };
-    };
-
-    # Anime-game
-    aagl = {
-      url = "github:ezKEa/aagl-gtk-on-nix";
-      inputs = {
-        nixpkgs.follows = "nixpkgs";
-        rust-overlay.follows = "rust-overlay";
-        flake-compat.follows = "";
       };
     };
 
@@ -101,11 +78,11 @@
     # defines self's packages (nahida cursor etc)
     packages = eachSystem (attrs: callModule ./pkgs attrs);
 
-    # nixos systems configured (greenery, quartz etc)
+    # nixos systems configured (greenery, kaolin etc)
     nixosConfigurations = callModule ./hosts {};
 
     # checks to validate and build systems (used in GitHub CI)
-    # imports from nixosConfigurations and iterates between each one as "nixos-quartz", "nixos-greenery", etc
+    # imports from nixosConfigurations and iterates between each one as "nixos-kaolin", "nixos-greenery", etc
     # thanks Mic92
     checks = nixpkgs.lib.genAttrs (import systems) (
       system: let
