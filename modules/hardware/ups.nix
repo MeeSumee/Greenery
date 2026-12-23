@@ -20,7 +20,7 @@
         # Client side monitoring
         upsmon = {
           monitor."SMX1500RMUNC" = {
-            system = "SMX1500RMUNC@verdure";
+            system = "SMX1500RMUNC@home";
             powerValue = 1;
             type = "secondary";
             user = "nut-observer";

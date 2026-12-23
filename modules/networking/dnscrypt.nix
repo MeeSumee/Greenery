@@ -47,7 +47,7 @@
 
           cloaking_rules = pkgs.writeText "cloaking_rules.txt" ''
             greenery fd7a:115c:a1e0::c437:101d
-            verdure fd7a:115c:a1e0::c737:c515
+            home fd7a:115c:a1e0::412b:6971
             kaolin fd7a:115c:a1e0::b637:7f6f
             seed fd7a:115c:a1e0::222b:883a
           '';

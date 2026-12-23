@@ -1,6 +1,5 @@
 {lib, ...}: {
   imports = [
-    ./aagl.nix
     ./chromium.nix
     ./foot.nix
     ./fuzzel.nix

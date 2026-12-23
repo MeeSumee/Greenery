@@ -10,9 +10,9 @@
       enable = true;
       maxretry = 3;
       ignoreIP = [
-        "greenery.onca-ph.ts.net"
+        "sapphire.onca-ph.ts.net"
         "obsidian.onca-ph.ts.net"
-        "kaolin.onca-ph.ts.net"
+        "debian.onca-ph.ts.net"
         "quartz.onca-ph.ts.net"
       ];
       bantime = "48h";

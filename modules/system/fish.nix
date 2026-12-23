@@ -78,7 +78,7 @@ in {
           snowshed = "${rebuildCommand} dry-build";
           schizo = "ssh sumee@greenery";
           libre = "ssh sumee@kaolin";
-          dream = "ssh sumee@verdure";
+          dream = "ssh sumee@seed";
           deploy = "${rebuildCommand} boot --target-host";
           remote = "${rebuildCommand} boot --build-host";
           prarie = "sudo borg create -s --progress /mnt/prarie::prarie-$(date) /run/media/sumee/emerald/";

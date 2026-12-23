@@ -6,7 +6,6 @@
 }: {
   imports = [
     ./amdgpu.nix
-    ./asus-numpad.nix
     ./audio.nix
     ./fprint.nix
     ./intelgpu.nix
