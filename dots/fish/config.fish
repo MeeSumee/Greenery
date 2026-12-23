@@ -31,7 +31,7 @@ if status is-interactive
     alias lt 'eza -l -a --icons --group-directories-first -T'
     alias schizo 'ssh sumee@greenery'
     alias libre 'ssh sumee@kaolin'
-    alias dream 'ssh sumee@verdure'
+    alias dream 'ssh sumee@seed'
     alias prarie 'sudo borg create -s --progress /mnt/prarie::prarie-$(date) /run/media/sumee/emerald/'
     alias grass 'sudo borg create -s --progress /mnt/grass::grass-$(date) /var/lib/2fauth /var/lib/private/anki-sync-server /var/lib/davis /var/lib/hass /var/lib/postgresql'
 
