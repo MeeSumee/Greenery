@@ -144,7 +144,7 @@
   networking.firewall.interfaces."tailscale0".allowedTCPPorts = [25565];
   programs.java = {
     enable = true;
-    package = pkgs.jdk17;
+    package = pkgs.jdk25;
   };
 
   # Agenix keyfile
