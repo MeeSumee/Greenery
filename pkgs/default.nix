@@ -8,7 +8,7 @@ lib.fix (self: let
   # NOTE TO SELF
   # If you're unsure what the new revision format is, just type main or random characters
   # and the caddy build will tell you the correct revision
-  revision = "v0.0.0-20260826180304-de41b249af4f";
+  revision = "v0.0.0-20261209051128-6aee672bb174";
 in {
   stmc-cursor = callPackage ./stmc.nix {};
   davinci = callPackage ./davinci.nix {};
@@ -22,6 +22,6 @@ in {
       "github.com/tailscale/caddy-tailscale@${revision}"
       # "github.com/caddy-dns/cloudflare@v0.2.4"
     ];
-    hash = "sha256-UTpKsbriOMTfgG36Y1VL1hPQUNhJzPmTyMUXi0WycAA=";
+    hash = "sha256-6v+y5qHPl2NYQlY+EIc9oiqhO3LujrQXXfMWjQT8GOk=";
   };
 })
