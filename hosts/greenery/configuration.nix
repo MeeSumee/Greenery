@@ -165,7 +165,7 @@
       prarie = {
         paths = ["/run/media/sumee/emerald"];
         repo = "ssh://sumee@seed//mnt/md0/repo";
-        environment.BORG_RSH = "ssh -i /home/sumee/.ssh/id_ed25519";
+        environment.BORG_RSH = "ssh -i /home/sumee/.ssh/id_mldsa44_ed25519";
         encryption = {
           mode = "repokey-blake2";
           passCommand = "cat ${config.age.secrets.secret1.path}";
